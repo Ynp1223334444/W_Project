@@ -1,0 +1,123 @@
+{
+    "name": "NRF24L01",
+    "target": "NRF24L01",
+    "toolchain": "AC5",
+    "toolchainLocation": "C:\\Users\\NH\\.eide\\tools\\armcc_v5_cracked",
+    "toolchainCfgFile": "c:\\Users\\NH\\.vscode\\extensions\\cl.eide-3.26.4\\res\\data\\models/arm.v5.model.json",
+    "buildMode": "fast|multhread",
+    "showRepathOnLog": true,
+    "threadNum": 32,
+    "rootDir": "d:\\HAL库\\project",
+    "dumpPath": "build\\NRF24L01",
+    "outDir": "build\\NRF24L01",
+    "ram": 131072,
+    "rom": 524288,
+    "incDirs": [
+        "NRF24L01/Core/Inc",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Inc",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy",
+        "NRF24L01/Drivers/CMSIS/Device/ST/STM32F4xx/Include",
+        "NRF24L01/Drivers/CMSIS/Include",
+        ".cmsis/include",
+        "NRF24L01/MDK-ARM/RTE/_NRF24L01"
+    ],
+    "libDirs": [],
+    "defines": [
+        "USE_HAL_DRIVER",
+        "STM32F407xx"
+    ],
+    "sourceList": [
+        "NRF24L01/Core/Src/gpio.c",
+        "NRF24L01/Core/Src/main.c",
+        "NRF24L01/Core/Src/spi.c",
+        "NRF24L01/Core/Src/stm32f4xx_hal_msp.c",
+        "NRF24L01/Core/Src/stm32f4xx_it.c",
+        "NRF24L01/Core/Src/system_stm32f4xx.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c",
+        "NRF24L01/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c",
+        "NRF24L01/MDK-ARM/startup_stm32f407xx.s"
+    ],
+    "alwaysInBuildSources": [],
+    "sourceParams": {},
+    "options": {
+        "version": 4,
+        "afterBuildTasks": [
+            {
+                "name": "axf to elf",
+                "command": "axf2elf -d \"${ToolchainRoot}\" -i \"${OutDir}/${ProjectName}.axf\" -o \"${OutDir}/${ProjectName}.elf\" > \"${OutDir}/axf2elf.log\""
+            }
+        ],
+        "asm-compiler": {
+            "defines": []
+        },
+        "beforeBuildTasks": [],
+        "c/cpp-compiler": {
+            "CXX_FLAGS": "--diag_suppress=1 --diag_suppress=1295",
+            "C_FLAGS": "--diag_suppress=1 --diag_suppress=1295",
+            "c99-mode": true,
+            "one-elf-section-per-function": true,
+            "optimization": "level-3",
+            "warnings": "all-warnings"
+        },
+        "global": {
+            "output-debug-info": "enable",
+            "use-microLIB": false,
+            "microcontroller-cpu": "cortex-m4-sp",
+            "microcontroller-fpu": "cortex-m4-sp",
+            "microcontroller-float": "cortex-m4-sp",
+            "$arch-extensions": "",
+            "$clang-arch-extensions": "",
+            "$armlink-arch-extensions": ""
+        },
+        "linker": {
+            "$outputTaskExcludes": [
+                ".bin"
+            ],
+            "output-format": "elf",
+            "ro-base": "",
+            "rw-base": "",
+            "xo-base": "",
+            "link-scatter": [
+                "d:/HAL库/project/build/NRF24L01/NRF24L01.sct"
+            ]
+        }
+    },
+    "env": {
+        "KEIL_OUTPUT_DIR": "NRF24L01",
+        "workspaceFolder": "d:\\HAL库\\project",
+        "workspaceFolderBasename": "project",
+        "OutDir": "d:\\HAL库\\project\\build\\NRF24L01",
+        "OutDirRoot": "build",
+        "OutDirBase": "build\\NRF24L01",
+        "ProjectName": "NRF24L01",
+        "ConfigName": "NRF24L01",
+        "ProjectRoot": "d:\\HAL库\\project",
+        "ExecutableName": "d:\\HAL库\\project\\build\\NRF24L01\\NRF24L01",
+        "ChipPackDir": "",
+        "ChipName": "",
+        "SYS_Platform": "win32",
+        "SYS_DirSep": "\\",
+        "SYS_DirSeparator": "\\",
+        "SYS_PathSep": ";",
+        "SYS_PathSeparator": ";",
+        "SYS_EOL": "\r\n",
+        "EIDE_BUILDER_DIR": "c:\\Users\\NH\\.vscode\\extensions\\cl.eide-3.26.4\\res\\tools\\win32\\unify_builder",
+        "EIDE_BINARIES_VER": "12.1.1",
+        "EIDE_MSYS": "C:\\Users\\NH\\.eide\\bin\\builder\\msys\\bin",
+        "EIDE_PY3_CMD": "C:\\Users\\NH\\.eide\\bin\\python36\\python3.exe",
+        "ToolchainRoot": "C:\\Users\\NH\\.eide\\tools\\armcc_v5_cracked"
+    },
+    "sysPaths": []
+}

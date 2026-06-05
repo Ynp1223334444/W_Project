@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp
+"rspi\startup_stm32f407xx.o"
+"rspi\main.o"
+"rspi\gpio.o"
+"rspi\adc.o"
+"rspi\stm32f4xx_it.o"
+"rspi\stm32f4xx_hal_msp.o"
+"rspi\stm32f4xx_hal_adc.o"
+"rspi\stm32f4xx_hal_adc_ex.o"
+"rspi\stm32f4xx_hal_rcc.o"
+"rspi\stm32f4xx_hal_rcc_ex.o"
+"rspi\stm32f4xx_hal_flash.o"
+"rspi\stm32f4xx_hal_flash_ex.o"
+"rspi\stm32f4xx_hal_flash_ramfunc.o"
+"rspi\stm32f4xx_hal_gpio.o"
+"rspi\stm32f4xx_hal_dma_ex.o"
+"rspi\stm32f4xx_hal_dma.o"
+"rspi\stm32f4xx_hal_pwr.o"
+"rspi\stm32f4xx_hal_pwr_ex.o"
+"rspi\stm32f4xx_hal_cortex.o"
+"rspi\stm32f4xx_hal.o"
+"rspi\stm32f4xx_hal_exti.o"
+"rspi\system_stm32f4xx.o"
+--strict --scatter "RSPI\RSPI.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "RSPI.map" -o RSPI\RSPI.axf
